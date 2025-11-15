@@ -4,15 +4,18 @@
   "description": "Standalone multi-tenant agency management module for Supabase",
   "type": "module",
   "scripts": {
-    "dev": "supabase start",
-    "stop": "supabase stop",
-    "reset": "supabase db reset",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "supabase:start": "supabase start",
+    "supabase:stop": "supabase stop",
+    "supabase:reset": "supabase db reset",
     "migrate": "supabase db push",
     "types": "supabase gen types typescript --local > src/types/database.types.ts",
     "functions:serve": "supabase functions serve",
     "functions:deploy": "supabase functions deploy ai-website-generator",
     "test": "echo 'No tests configured yet'",
-    "lint": "echo 'No linting configured yet'"
+    "lint": "next lint"
   },
   "keywords": [
     "supabase",
@@ -26,9 +29,18 @@
   "license": "MIT",
   "devDependencies": {
     "@supabase/supabase-js": "^2.39.3",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.17",
     "typescript": "^5.3.3"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.39.3"
+    "@supabase/supabase-js": "^2.39.3",
+    "next": "^16.0.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
   }
 }
